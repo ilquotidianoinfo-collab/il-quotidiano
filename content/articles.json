@@ -1,0 +1,158 @@
+{
+  "articles": [
+    {
+      "id": "cinema-d-autore-il-pubblico-riscopre-le-sale-di-quartiere",
+      "cat": "Cultura",
+      "titolo": "Cinema d'autore: il pubblico riscopre le sale di quartiere",
+      "sommario": "Rassegne tematiche e incontri con i registi riportano gli spettatori davanti al grande schermo.",
+      "autore": "Redazione",
+      "data": "2026-09-18",
+      "colore": "#9c7a14",
+      "emoji": "🎬",
+      "testo": "Le piccole sale propongono cicli dedicati a generi e registi, spesso con dibattiti dopo la proiezione.\n\nPer i gestori, la formula vincente è creare un appuntamento fisso che dia al pubblico un motivo per uscire di casa."
+    },
+    {
+      "id": "citta-piu-vivibili-come-cambiano-le-periferie-italiane",
+      "cat": "Attualità",
+      "titolo": "Città più vivibili: come cambiano le periferie italiane",
+      "sommario": "Nuovi parchi, trasporti e servizi di quartiere stanno ridisegnando le aree urbane meno centrali.",
+      "autore": "Redazione",
+      "data": "2026-12-17",
+      "colore": "#c9a227",
+      "emoji": "🏙️",
+      "testo": "Da nord a sud, diverse amministrazioni stanno investendo nella riqualificazione delle periferie, puntando su verde pubblico, piste ciclabili e spazi condivisi.\n\nGli esperti sottolineano che la vera sfida sarà la continuità: i progetti funzionano quando i residenti vengono coinvolti fin dall'inizio e i servizi restano aperti nel tempo."
+    },
+    {
+      "id": "corsa-amatoriale-in-crescita-perche-sempre-piu-persone-si-iscrivono",
+      "cat": "Sport",
+      "titolo": "Corsa amatoriale in crescita: perché sempre più persone si iscrivono",
+      "sommario": "Le gare cittadine registrano numeri record, tra salute, socialità e obiettivi personali.",
+      "autore": "Redazione",
+      "data": "2026-12-15",
+      "colore": "#b8860b",
+      "emoji": "🏃",
+      "testo": "Gli organizzatori delle maratone locali parlano di iscrizioni in aumento, soprattutto tra chi ha iniziato a correre da meno di due anni.\n\nAllenatori e medici dello sport consigliano progressione graduale, scarpe adatte e un controllo medico prima di iniziare."
+    },
+    {
+      "id": "dormire-bene-cosa-dicono-gli-studi-sul-sonno",
+      "cat": "Scienza",
+      "titolo": "Dormire bene: cosa dicono gli studi sul sonno",
+      "sommario": "Regolarità degli orari e luce naturale sono tra i fattori più importanti per il riposo.",
+      "autore": "Redazione",
+      "data": "2026-11-20",
+      "colore": "#e0c15a",
+      "emoji": "🌙",
+      "testo": "Ricerche recenti confermano che andare a letto e svegliarsi ogni giorno alla stessa ora migliora la qualità del sonno.\n\nRidurre gli schermi prima di coricarsi e ridurre la caffeina nel pomeriggio sono consigli ricorrenti degli specialisti."
+    },
+    {
+      "id": "energie-rinnovabili-nuovi-impianti-per-i-piccoli-comuni",
+      "cat": "Scienza",
+      "titolo": "Energie rinnovabili: nuovi impianti per i piccoli comuni",
+      "sommario": "Le comunità energetiche permettono ai cittadini di produrre e condividere energia pulita.",
+      "autore": "Redazione",
+      "data": "2026-12-14",
+      "colore": "#e0c15a",
+      "emoji": "☀️",
+      "testo": "In diversi borghi nascono comunità energetiche in cui famiglie, negozi e uffici condividono l'energia prodotta da pannelli solari comuni.\n\nI benefici attesi sono bollette più leggere e minore impatto ambientale, ma serve semplificare le procedure burocratiche."
+    },
+    {
+      "id": "giovani-talenti-e-settori-giovanili-serve-piu-formazione",
+      "cat": "Sport",
+      "titolo": "Giovani talenti e settori giovanili: serve più formazione",
+      "sommario": "Allenatori e società puntano su crescita e divertimento prima dei risultati immediati.",
+      "autore": "Redazione",
+      "data": "2026-11-28",
+      "colore": "#b8860b",
+      "emoji": "⚽",
+      "testo": "Le società più attente stanno investendo nella preparazione di istruttori e nel dialogo con le famiglie.\n\nL'obiettivo è formare atleti completi, oltre che persone, evitando specializzazioni troppo precoci."
+    },
+    {
+      "id": "il-ritorno-delle-librerie-indipendenti",
+      "cat": "Cultura",
+      "titolo": "Il ritorno delle librerie indipendenti",
+      "sommario": "Eventi, club di lettura e consigli personali: così i piccoli librai conquistano nuovi lettori.",
+      "autore": "Redazione",
+      "data": "2026-12-15",
+      "colore": "#7a5c12",
+      "emoji": "📚",
+      "testo": "Dopo anni difficili, le librerie indipendenti puntano sulla comunità: presentazioni, laboratori per ragazzi e serate a tema.\n\nPer i librai il segreto è offrire ciò che una piattaforma online non può dare: la conversazione e la scoperta casuale."
+    },
+    {
+      "id": "intelligenza-artificiale-in-redazione-opportunita-e-regole",
+      "cat": "Tecnologia",
+      "titolo": "Intelligenza artificiale in redazione: opportunità e regole",
+      "sommario": "Gli strumenti automatici aiutano nelle ricerche, ma servono trasparenza e verifica umana.",
+      "autore": "Redazione",
+      "data": "2026-12-16",
+      "colore": "#d4af37",
+      "emoji": "🤖",
+      "testo": "Molte redazioni sperimentano assistenti digitali per trascrivere interviste, riassumere documenti e analizzare dati.\n\nIl principio condiviso è che ogni contenuto resti verificato da una persona, con indicazioni chiare ai lettori sull'uso di questi strumenti."
+    },
+    {
+      "id": "lavoro-da-remoto-l-equilibrio-tra-casa-e-ufficio",
+      "cat": "Economia",
+      "titolo": "Lavoro da remoto: l'equilibrio tra casa e ufficio",
+      "sommario": "Le aziende sperimentano settimane miste e orari flessibili per attrarre e trattenere i talenti.",
+      "autore": "Redazione",
+      "data": "2026-12-10",
+      "colore": "#9c7a14",
+      "emoji": "💻",
+      "testo": "Il modello ibrido si sta consolidando: due o tre giorni in sede, il resto da casa o in spazi di coworking.\n\nI lavoratori apprezzano la flessibilità, mentre i dirigenti lavorano su comunicazione e coesione dei team."
+    },
+    {
+      "id": "mobilita-sostenibile-il-treno-regionale-torna-protagonista",
+      "cat": "Attualità",
+      "titolo": "Mobilità sostenibile: il treno regionale torna protagonista",
+      "sommario": "Nuove tratte e orari cadenzati cercano di convincere i pendolari a lasciare l'auto.",
+      "autore": "Redazione",
+      "data": "2026-10-30",
+      "colore": "#c9a227",
+      "emoji": "🚆",
+      "testo": "Le regioni stanno rinnovando i convogli e potenziando le tratte più frequentate dai pendolari.\n\nLe associazioni dei viaggiatori chiedono puntualità e biglietti integrati con bus e metropolitane."
+    },
+    {
+      "id": "musei-aperti-la-sera-l-arte-incontra-la-citta",
+      "cat": "Cultura",
+      "titolo": "Musei aperti la sera: l'arte incontra la città",
+      "sommario": "Aperture serali, visite guidate e concerti portano nuovo pubblico nelle sale espositive.",
+      "autore": "Redazione",
+      "data": "2026-12-05",
+      "colore": "#7a5c12",
+      "emoji": "🎨",
+      "testo": "Diversi musei hanno esteso gli orari serali con ingressi ridotti e programmi speciali per giovani e famiglie.\n\nI direttori segnalano un pubblico più vario, con visitatori che spesso tornano per scoprire altre collezioni."
+    },
+    {
+      "id": "piccole-imprese-e-digitale-la-svolta-passa-dai-pagamenti-elettronici",
+      "cat": "Economia",
+      "titolo": "Piccole imprese e digitale: la svolta passa dai pagamenti elettronici",
+      "sommario": "Sempre più negozi di quartiere adottano strumenti online per vendere e gestire il magazzino.",
+      "autore": "Redazione",
+      "data": "2026-12-16",
+      "colore": "#9c7a14",
+      "emoji": "💶",
+      "testo": "Un'indagine tra artigiani e commercianti mostra una crescita costante dell'uso di pagamenti digitali e di piattaforme di vendita online.\n\nRestano ostacoli come la formazione e i costi iniziali, ma molti titolari parlano di maggiore visibilità e di clienti più giovani."
+    },
+    {
+      "id": "scuola-e-orientamento-come-aiutare-i-ragazzi-a-scegliere",
+      "cat": "Attualità",
+      "titolo": "Scuola e orientamento: come aiutare i ragazzi a scegliere",
+      "sommario": "Più laboratori, incontri con professionisti e percorsi misti per decidere con maggiore consapevolezza.",
+      "autore": "Redazione",
+      "data": "2026-12-12",
+      "colore": "#c9a227",
+      "emoji": "🎓",
+      "testo": "Molti istituti hanno ampliato i programmi di orientamento, coinvolgendo università, aziende e associazioni del territorio.\n\nSecondo gli insegnanti, il passo decisivo è ascoltare gli interessi dei ragazzi senza imporre aspettative."
+    },
+    {
+      "id": "sicurezza-online-cinque-abitudini-per-proteggere-i-tuoi-account",
+      "cat": "Tecnologia",
+      "titolo": "Sicurezza online: cinque abitudini per proteggere i tuoi account",
+      "sommario": "Password uniche, verifica in due passaggi e aggiornamenti: piccoli gesti che fanno la differenza.",
+      "autore": "Redazione",
+      "data": "2026-12-08",
+      "colore": "#d4af37",
+      "emoji": "🔒",
+      "testo": "Gli esperti ricordano che la maggior parte delle violazioni nasce da password deboli o riutilizzate.\n\nUn gestore di password, la verifica in due passaggi e la diffidenza verso link sospetti riducono molto il rischio."
+    }
+  ]
+}

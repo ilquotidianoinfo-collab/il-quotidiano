@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Il Quotidiano – Tutto quello che conta, ogni giorno</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Il Quotidiano: attualità, politica, economia, tecnologia, cultura, sport e altro.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+<script>
+// Inviti e recupero password degli admin arrivano su questa pagina
+if (/(invite|confirmation|recovery|email_change)_token=/.test(location.hash)) {
+  const s = document.createElement('script');
+  s.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+  s.onload = () => { netlifyIdentity.on('login', () => location.replace('admin/')); netlifyIdentity.init(); };
+  document.head.appendChild(s);
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <!-- SPAZIO LOGO: sostituisci assets/logo.png con il tuo logo -->
+    <a class="brand" href="#/" aria-label="Home"><img src="assets/logo.png" alt="Il Quotidiano" height="40"></a>
+    <div class="actions">
+      <button id="btn-search" class="ib" aria-label="Cerca">🔍</button>
+      <button id="btn-install" class="ib" aria-label="Installa app" hidden><span class="ic">📲</span><span class="lbl">Installa app</span></button>
+      <button id="btn-notify" class="ib" aria-label="Attiva notifiche"><span class="ic">🔔</span><span class="lbl">Attiva notifiche</span></button>
+    </div>
+    <form id="cerca" role="search"><input id="q" type="search" placeholder="Cerca un articolo" aria-label="Cerca" enterkeyhint="search"></form>
+  </div>
+  <nav class="wrap cats" id="nav" aria-label="Sezioni"></nav>
+</header>
+
+<main class="wrap" id="app"></main>
+
+<section class="partners wrap" aria-label="Partner">
+  <p>I nostri partner</p>
+  <!-- SPAZIO LOGHI PARTNER: sostituisci i segnaposto con <img src="assets/partner1.svg"> -->
+  <div class="logos"><span>Logo partner</span><span>Logo partner</span><span>Logo partner</span><span>Logo partner</span></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="logo-footer" src="assets/logo-completo.png" alt="Il Quotidiano, dal 2026">
+    <div><a href="#/chi-siamo">Chi siamo</a> · <a href="admin/">Area redazione</a></div>
+    <div id="info"></div>
+    <div>© 2026 Il Quotidiano</div>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

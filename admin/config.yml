@@ -1,0 +1,36 @@
+# Configurazione Decap CMS per Il Quotidiano.
+# Le modifiche qui cambiano il pannello: categorie, campi, ecc.
+
+backend:
+  name: github
+  repo: ilquotidianoinfo-collab/il-quotidiano
+  branch: main             # ramo da cui il sito viene pubblicato
+
+publish_mode: editorial_workflow   # bozza -> pronto -> pubblicato
+media_folder: "assets/uploads"     # dove vengono salvate le immagini caricate
+public_folder: "/assets/uploads"   # come il sito le trova
+locale: "it"
+
+collections:
+  - name: "articoli"
+    label: "Articoli"
+    label_singular: "articolo"
+    folder: "content/articles"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: "titolo"
+    summary: "{{titolo}} – {{cat}}"
+    fields:
+      - { label: "Titolo", name: "titolo", widget: "string" }
+      - label: "Categoria"
+        name: "cat"
+        widget: "select"
+        options: ["Attualità", "Economia", "Tecnologia", "Cultura", "Sport", "Scienza"]
+      - { label: "Autore", name: "autore", widget: "string" }
+      - { label: "Data", name: "data", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Sommario (1-2 frasi)", name: "sommario", widget: "text" }
+      - { label: "Testo (lascia una riga vuota tra un paragrafo e l'altro)", name: "testo", widget: "text" }
+      - { label: "Immagine di copertina (facoltativa)", name: "immagine", widget: "image", required: false }
+      - { label: "Emoji (se non c'è immagine)", name: "emoji", widget: "string", default: "📰", required: false }
+      - { label: "Colore (se non c'è immagine)", name: "colore", widget: "color", default: "#c9a227", required: false }
